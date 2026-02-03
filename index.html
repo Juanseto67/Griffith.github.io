@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi Portfolio</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+      body {
+      background-image: 
+        linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+        url(Commons/Images/Fondo.jpg);
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      color: #e5e7eb;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #000000;
+      background: linear-gradient(360deg, rgba(0, 0, 0, 1) 0%, rgba(2, 16, 25, 1) 50%, rgba(4, 37, 64, 1) 100%);
+
+      padding: 3rem 1rem;
+      text-align: center;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+    }
+
+    header p {
+      margin-top: 1rem;
+      font-size: 1.2rem;
+      color: #c7d2fe;
+    }
+
+    section {
+      max-width: 900px;
+      margin: auto;
+      padding: 3rem 1rem;
+    }
+
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      border-bottom: 2px solid #2563eb;
+      display: inline-block;
+      padding-bottom: 0.3rem;
+      -webkit-text-stroke: #000000 1.5px;
+    }
+
+    .about p {
+      margin-top: 1rem;
+      color: #d1d5db;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    .card {
+      background-color: #020617;
+      border-radius: 12px;
+      padding: 1.5rem;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card h3 {
+      margin-bottom: 0.5rem;
+    }
+
+    .card p {
+      color: #9ca3af;
+      font-size: 0.95rem;
+    }
+
+    .skills ul {
+      list-style: none;
+      margin-top: 1rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 0.5rem;
+    }
+
+    .skills li {
+      background-color: #020617;
+      padding: 0.6rem 1rem;
+      border-radius: 8px;
+      text-align: center;
+      color: #c7d2fe;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      background-color: #020617;
+      color: #9ca3af;
+    }
+
+    a {
+      color: #60a5fa;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .fotos-videos .card {
+      text-align: center;
+      background-color: #020617;
+    }
+
+    .fotos-videos img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 8px;
+      object-fit: cover;
+    }
+
+    .fotos-videos video {
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Griffith</h1>
+    <p>Desarrollador | Programador | Scripter</p>
+  </header>
+
+  <section class="about">
+    <h2>Sobre mí: </h2>
+    
+    <div class="projects">
+      <div class="card">
+        <p>
+          <strong>"Soy un desarrollador en crecimiento con interés en programación y desarrollo.
+      Me gusta aprender creando proyectos y mejorando mis habilidades día a día."</strong>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Proyectos</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>Proyecto 1</h3>
+        <p>Un juego plataformas en 2D con varios mundos interesantes con su dificultad: <a href="https://www.roblox.com/es/games/89967285791667/Way-Home">Way Home</a></p>
+      </div>
+      <div class="card">
+        <h3>Proyecto 2</h3>
+        <p>Juego FPS utilizando el popular sistema ACS: <a href="https://www.roblox.com/es/games/102502621153238/N-B-C-The-Shooter-Game">The Shooter Game</a></p>
+      </div>
+      <div class="card">
+        <h3>Proyecto 3</h3>
+        <p>Proyecto experimental basado en temas actuales: <a href="https://www.roblox.com/es/games/113912543844057/Survive-to-Brainrots">Survive to Brainrots</a> </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="skills">
+    <h2>Habilidades</h2>
+    <ul>
+      <li>Trabajo en equipo</li>
+      <li>Lua</li>
+      <li>Siempre pendiente al Feedback</li>
+    </ul>
+  </section>
+
+  <section class="fotos-videos"> 
+    <h2>Fotos y Videos</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>Renders básicos hechos en el Studio</h3>
+        <p><img src="Commons/Images/Veryscared.jpg" alt="Foto 1"></p>
+        <p><img src="Commons/Images/Miniatura.webp" alt="Foto 2"></p>
+      </div>
+      <div class="card">
+        <h3>Una parte de un básico sistema de combate y un fragmento de otro proyecto</h3>
+        <p>
+          <video controls>
+            <source src="Commons/Videos/CombatSystem.mp4" type="video/mp4">
+          </video>
+      <video controls>
+        <source src="Commons/Videos/Way Home.mp4" type="video/mp4">
+      </video>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Contactos</h2>
+    <p><strong>Email:</strong> <a href="mailto:dobblebimplantados1010@outlook.com">dobblebimplantados1010@outlook.com</a></p>
+    <p><strong>GitHub:</strong> <a href="#">github.com/Juanseto67</a></p>
+    <p><strong>Discord:</strong> @grfthx</p>
+  </section>
+
+  <footer>
+    <p>© 2026 - PortFolio Hecho por Juan Cruz (Griffith)</p>
+  </footer>
+
+</body>
+</html>
